@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 976f1d6f5d11482dbd9f0306de0d5956, type: 3}
+  m_Name: BuildingViewFacrotyConfig
+  m_EditorClassIdentifier: Infrastructure::Infrastructure.BuildingViewConfig
+  _housePrefab: {fileID: 5961477904945593727, guid: cd1c4b7f3e5a3f0469e153681f00abd9, type: 3}
+  _farmPrefab: {fileID: 2757394401267429002, guid: f31743c2f2a4e134984a8086248c6bf1, type: 3}
+  _cavePrefab: {fileID: 5937186806972497019, guid: c70ec857b0caa5547a74925c12d5d035, type: 3}
